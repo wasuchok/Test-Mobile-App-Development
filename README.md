@@ -13,3 +13,5 @@
 ![รูปที่ 4](assets/4.png)
 
 ![รูปที่ 5](assets/5.png)
+
+![รูปที่ 6](assets/6.png)
